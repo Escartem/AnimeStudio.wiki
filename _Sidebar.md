@@ -3,7 +3,7 @@
 * ### Acquiring the tool
 * ### Navigating the UI
 * ### Warnings
-# Preparing the tool for Hoyo Games
+# Configuring the tool for Hoyo Games
 * ### Settings
 * ### Building the maps
     * ### Asset Map
