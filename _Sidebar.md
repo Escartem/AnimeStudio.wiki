@@ -12,7 +12,7 @@
 # Examples
 * ### Extracting a model
 * ### Extracting a TCG Card
-# Common issue
+# Common issues
 * ### Cannot find asset in hierarchy
 * ### Failed to deoptimise character
 * ### Taking too much RAM !
