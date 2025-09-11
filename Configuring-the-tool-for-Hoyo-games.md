@@ -2,11 +2,11 @@
 
 Now that you have Studio ready and running, it's time to configure it ! In the following examples, I'll use Genshin, but the same principles apply to the other games. First, we need to set the game. To do this, we will click on Options > Select Game. Then in the pop-up, game type is `Hoyo game`, game is the one you need, and for the version, `Live` means the latest version; the other options are for early builds of the game.
 
-<img width="1122" height="600" alt="image" src="https://github.com/user-attachments/assets/a1add93d-20c7-4713-820e-c72f76331a8c" />
+<img width="500" height="267" alt="image" src="https://github.com/user-attachments/assets/a1add93d-20c7-4713-820e-c72f76331a8c" />
 
 The second setting that you have to change is the scale factor of models; you can edit it in Options > Export options. The default value is `1`, set it to `100` :
 
-<img width="1256" height="1110" alt="image" src="https://github.com/user-attachments/assets/41769013-4801-47a1-b325-373b67aec27d" />
+<img width="500" height="441" alt="image" src="https://github.com/user-attachments/assets/41769013-4801-47a1-b325-373b67aec27d" />
 
 These options are automatically saved, so you don't need to redo this each time.
 
