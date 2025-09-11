@@ -11,7 +11,7 @@
 * #### [ZZZ Special Case](https://github.com/Escartem/AnimeStudio/wiki/Configuring-the-tool-for-Hoyo-games#zzz-special-case)
 # [Examples](https://github.com/Escartem/AnimeStudio/wiki/Examples)
 * ### [Extracting a model](https://github.com/Escartem/AnimeStudio/wiki/Example-1-%E2%80%90-Extracting-a-character-model)
-* ### [Extracting a TCG Card](https://github.com/Escartem/AnimeStudio/wiki/Example-2-%E2%80%90-Extracting-a-TCG-card)
+* ### [Extracting a GCG Card](https://github.com/Escartem/AnimeStudio/wiki/Example-2-%E2%80%90-Extracting-a-GCG-card)
 # [Common issues](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues)
 * ### [Cannot find asset in hierarchy](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#cannot-find-asset-in-hierarchy)
 * ### [Failed to deoptimise character](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#failed-to-deoptimise-character)
