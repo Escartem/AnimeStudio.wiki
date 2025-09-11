@@ -1,18 +1,18 @@
-# Home
-# Introduction
-* ### Acquiring the tool
-* ### Navigating the UI
-* ### Warnings
-# Configuring the tool for Hoyo Games
-* ### Settings
-* ### Building the maps
-    * ### Asset Map
-    * ### CAB Map
-* #### ZZZ Special Case
-# Examples
-* ### Extracting a model
-* ### Extracting a TCG Card
-# Common issues
-* ### Cannot find asset in hierarchy
-* ### Failed to deoptimise character
-* ### Taking too much RAM !
+# [Home](https://github.com/Escartem/AnimeStudio/wiki)
+# [Introduction](https://github.com/Escartem/AnimeStudio/wiki/Introduction)
+* ### [Acquiring the tool](https://github.com/Escartem/AnimeStudio/wiki/Introduction#acquiring-the-tool)
+* ### [Navigating the UI](https://github.com/Escartem/AnimeStudio/wiki/Introduction#navigating-the-ui)
+* ### [Warnings](https://github.com/Escartem/AnimeStudio/wiki/Introduction#warnings)
+# [Configuring the tool for Hoyo Games](https://github.com/Escartem/AnimeStudio/wiki/Configuring-the-tool-for-Hoyo-games)
+* ### [Settings](https://github.com/Escartem/AnimeStudio/wiki/Configuring-the-tool-for-Hoyo-games#settings)
+* ### [Building the maps](https://github.com/Escartem/AnimeStudio/wiki/Configuring-the-tool-for-Hoyo-games#building-the-maps)
+    * ### [Asset Map](https://github.com/Escartem/AnimeStudio/wiki/Configuring-the-tool-for-Hoyo-games#asset-map)
+    * ### [CAB Map](https://github.com/Escartem/AnimeStudio/wiki/Configuring-the-tool-for-Hoyo-games#cab-map)
+* #### [ZZZ Special Case](https://github.com/Escartem/AnimeStudio/wiki/Configuring-the-tool-for-Hoyo-games#zzz-special-case)
+# [Examples](https://github.com/Escartem/AnimeStudio/wiki/Examples)
+* ### [Extracting a model](https://github.com/Escartem/AnimeStudio/wiki/Example-1-%E2%80%90-Extracting-a-character-model)
+* ### [Extracting a TCG Card](https://github.com/Escartem/AnimeStudio/wiki/Example-2-%E2%80%90-Extracting-a-TCG-card)
+# [Common issues](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues)
+* ### [Cannot find asset in hierarchy](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#cannot-find-asset-in-hierarchy)
+* ### [Failed to deoptimise character](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#failed-to-deoptimise-character)
+* ### [Taking too much RAM !](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#taking-too-much-ram-)
