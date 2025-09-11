@@ -4,4 +4,4 @@
 
 You have the following 2 examples available, both covering different things :
 - Extracting a character model
-- Extracting a TCG card
+- Extracting a GCG card
