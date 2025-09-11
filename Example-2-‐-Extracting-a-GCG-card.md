@@ -106,4 +106,4 @@ Looks good, so that's it, we are fully done now (●'◡'●)
 ***
 
 
-# 📑 Now, with all we've seen so far, you should know roughly everything required for the basics of the tool. You can still look at common issues page if necessary, otherwise have fun !
+# [📑 Now, with all we've seen so far, you should know roughly everything required for the basics of the tool. You can still look at common issues page if necessary, otherwise have fun !](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues)
