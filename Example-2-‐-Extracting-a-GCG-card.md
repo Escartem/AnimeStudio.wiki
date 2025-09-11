@@ -4,7 +4,7 @@ For this second example, we will see how to export a Genshin GCG card and the an
 
 So unlike before, we will need to rebuild the AssetMap but a different version, to do go to Options > Export Options, and uncheck `Minimal AssetMap`
 
-<img width="550" height="486" alt="image" src="https://github.com/user-attachments/assets/9e9be5dc-75a9-4233-817a-04264c33cbfa" />
+<img width="500" height="441" alt="image" src="https://github.com/user-attachments/assets/9e9be5dc-75a9-4233-817a-04264c33cbfa" />
 
 Then rebuild the map only.
 
@@ -17,7 +17,7 @@ Once done, we load the map as usual and search for `gcg_cardface_char_avatar_[ch
 > [!TIP]
 > Some characters have a different internal name. To find it, you can use [this site](https://assets.escartem.moe) as a reference, go to the Avatar folder and search here
 
-<img width="2229" height="1292" alt="image" src="https://github.com/user-attachments/assets/9e40656c-c41d-4870-8723-85cb6fc888a1" />
+<img width="500" height="289" alt="image" src="https://github.com/user-attachments/assets/9e40656c-c41d-4870-8723-85cb6fc888a1" />
 
 In here we will look for 3 specific assets :
 
@@ -38,27 +38,27 @@ encounter)
 
 Once they are extracted, we will select the third asset, the tool may give you a pop-up asking you to select a file, for hoyo games and a lot of encrypted ones, that file is not easily obtainable, and in the context of this extraction, we don't need it anyway, so you can just dismiss it. Then extract the asset using Export > Raw > Selected assets.
 
-<img width="787" height="355" alt="image" src="https://github.com/user-attachments/assets/51fd70c3-f0b8-4c59-a058-3b63ecd9d2b9" />
+<img width="500" height="225" alt="image" src="https://github.com/user-attachments/assets/51fd70c3-f0b8-4c59-a058-3b63ecd9d2b9" />
 
 Now we need to work on the files a bit, starting with the `MonoBehavior` one ending in `.dat`, open it an hex editor of your choice, and it should look like this :
 
-<img width="1277" height="648" alt="image" src="https://github.com/user-attachments/assets/ada3d046-52d7-47f3-881c-a934584aa71d" />
+<img width="500" height="253" alt="image" src="https://github.com/user-attachments/assets/ada3d046-52d7-47f3-881c-a934584aa71d" />
 
 Now let's focus on the `Decoded text` column, in here we will look for the **second** occurrence of the card name, ending in `.tga` :
 
-<img width="280" height="334" alt="image" src="https://github.com/user-attachments/assets/e2994277-f701-4fab-9d10-476b3cef36e4" />
+<img width="500" height="596" alt="image" src="https://github.com/user-attachments/assets/e2994277-f701-4fab-9d10-476b3cef36e4" />
 
 Then select all the bytes before that and remove them, so the beginning of the file should now look like this :
 
-<img width="346" height="325" alt="image" src="https://github.com/user-attachments/assets/70adc01f-8ec4-4630-b809-413a9b6f503e" />
+<img width="500" height="469" alt="image" src="https://github.com/user-attachments/assets/70adc01f-8ec4-4630-b809-413a9b6f503e" />
 
 Now, we will select the `.tga` part and replace it with `.png`. After done, we will go to the bottom of the file to finish.
 
-<img width="327" height="144" alt="image" src="https://github.com/user-attachments/assets/17102a8b-b2f9-4954-b054-c5d7e18ec597" />
+<img width="500" height="220" alt="image" src="https://github.com/user-attachments/assets/17102a8b-b2f9-4954-b054-c5d7e18ec597" />
 
 In here, we will look for the end of the text, also marked by the end of the last number, select the bytes after and remove them too :
 
-<img width="307" height="136" alt="image" src="https://github.com/user-attachments/assets/7ca9f902-28be-447d-a64b-0eb3fbabb9ea" />
+<img width="500" height="221" alt="image" src="https://github.com/user-attachments/assets/7ca9f902-28be-447d-a64b-0eb3fbabb9ea" />
 
 And then save the file ! And you can also rename it to something like `Gcg_CardFace_Char_Avatar_Klee_Spine.atlas`.
 
@@ -71,7 +71,7 @@ Once this step is done, we *should* be able to go but a lot of tools won't suppo
 
 After the conversion is done, you can use any online spine viewer like [this one](https://t-tonyo-maru.github.io/pub_web_spine-web-player-custom/) to test by giving it your `.atlas`, `.png` and `.json`.
 
-<img width="2464" height="1234" alt="image" src="https://github.com/user-attachments/assets/af71c1af-aeb4-4b82-9f8c-13fded2c7b47" />
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/af71c1af-aeb4-4b82-9f8c-13fded2c7b47" />
 
 > [!INFO]
 > The GCG cards use something called spine for animations, you can search on the internet for any spine tool to work on them or edit them
@@ -80,25 +80,25 @@ After the conversion is done, you can use any online spine viewer like [this one
 
 In some cases, after importing your 3 files the tool may still fail to preview the card, this can happen if the json was improperly made, like in the case of Citlali :
 
-<img width="547" height="532" alt="image" src="https://github.com/user-attachments/assets/07545aee-4858-48f2-8fe2-697ce0eeed7c" />
+<img width="500" height="486" alt="image" src="https://github.com/user-attachments/assets/07545aee-4858-48f2-8fe2-697ce0eeed7c" />
 
 To fix that, we will open the `.json` file in a JSON editor or validator and search for syntax errors :
 
-<img width="2063" height="670" alt="image" src="https://github.com/user-attachments/assets/1a2ab9d9-9a28-47b3-a42a-c4fb3023cda7" />
+<img width="500" height="162" alt="image" src="https://github.com/user-attachments/assets/1a2ab9d9-9a28-47b3-a42a-c4fb3023cda7" />
 
 By clicking on the first error, we can see where the issue is :
 
-<img width="843" height="138" alt="image" src="https://github.com/user-attachments/assets/d65a63b1-9120-4923-bab8-a2f6edc2adb0" />
+<img width="500" height="81" alt="image" src="https://github.com/user-attachments/assets/d65a63b1-9120-4923-bab8-a2f6edc2adb0" />
 
 The name was ending with "\" which was escaping the quote and breaking the syntax, so let's open it in a text editor and remove the backslash.
 
 Just to make sure there aren't any other issues let's validate the json again :
 
-<img width="2084" height="249" alt="image" src="https://github.com/user-attachments/assets/898f7b4a-511f-4f52-b80e-fc560d194984" />
+<img width="500" height="59" alt="image" src="https://github.com/user-attachments/assets/898f7b4a-511f-4f52-b80e-fc560d194984" />
 
 Perfect ! Now let's try loading the 3 files again.
 
-<img width="2468" height="1231" alt="image" src="https://github.com/user-attachments/assets/6880ab3a-0621-4d4f-a467-986557d4f2ab" />
+<img width="500" height="249" alt="image" src="https://github.com/user-attachments/assets/6880ab3a-0621-4d4f-a467-986557d4f2ab" />
 
 Looks good, so that's it, we are fully done now (*/ω＼*)
 
