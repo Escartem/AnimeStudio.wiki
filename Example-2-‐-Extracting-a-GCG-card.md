@@ -1,6 +1,6 @@
-# Extracting a TCG Card
+# Extracting a GCG Card
 
-For this second example, we will see how to export a Genshin TCG card and the animations for Klee's card. We will not explain all the elements already seen before to focus on the new subjects seen here. And while a TCG card is very specific it is again a way to present a lot of situations you may face even in others games.
+For this second example, we will see how to export a Genshin GCG card and the animations for Klee's card. We will not explain all the elements already seen before to focus on the new subjects seen here. And while a GCG card is very specific it is again a way to present a lot of situations you may face even in others games.
 
 So unlike before, we will need to rebuild the AssetMap but a different version, to do go to Options > Export Options, and uncheck `Minimal AssetMap`
 
