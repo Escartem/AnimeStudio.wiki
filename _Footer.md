@@ -1,1 +1,1 @@
-test
+Something is missing ? Outdated instructions ? Need some more help ? Join the [discord](https://discord.gg/fzRdtVh) and ask !
