@@ -100,7 +100,7 @@ Perfect ! Now let's try loading the 3 files again.
 
 <img width="500" height="249" alt="image" src="https://github.com/user-attachments/assets/6880ab3a-0621-4d4f-a467-986557d4f2ab" />
 
-Looks good, so that's it, we are fully done now (*/ω＼*)
+Looks good, so that's it, we are fully done now (\*/ω＼\*)
 
 
 ***
