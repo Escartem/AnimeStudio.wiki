@@ -43,4 +43,4 @@ And this is done! For the next parts, animating, posing, shading, etc. you shoul
 ***
 
 
-# You can now look at the second example to see more stuff you can do with Studio 🔥 
+# [🔥 You can now look at the second example to see more stuff you can do with Studio](https://github.com/Escartem/AnimeStudio/wiki/Example-2-%E2%80%90-Extracting-a-GCG-card)
