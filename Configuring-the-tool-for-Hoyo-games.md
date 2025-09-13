@@ -10,6 +10,11 @@ The second setting that you have to change is the scale factor of models; you ca
 
 These options are automatically saved, so you don't need to redo this each time.
 
+To save time, you should build the maps by selecting the Blocks folder of your game, not the base one that has the .exe, you can find them there :
+- `GenshinImpact_Data/StreamingAssets/AssetBundles/blocks`
+- `StarRail_Data/StreamingAssets/Asb/Windows`
+- `ZenlessZoneZero_Data/StreamingAssets/Blocks`
+
 
 ***
 
