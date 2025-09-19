@@ -1,6 +1,6 @@
 # Extracting a model
 
-For this example, we will export Furina from the game, so first we assume you have correctly made the CAB Map and Asset Map, so first do Maps > Open Asset Browser. Then in the freshly opened window, click on `Load AssetMap` and select the `.map` file created (the Asset Map). Wait for the assets to display and then we can begin doing our search. So characters in the game follow this naming pattern : `avatar_[body type]_[weapon type]_[name]` for for Furina it is `avatar_girl_sword_furina`, if you need any help finding this, look up on [this website](https://asssets.escartem.moe) to find it.
+For this example, we will export Furina from the game, so first we assume you have correctly made the CAB Map and Asset Map, so first do Maps > Open Asset Browser. Then in the freshly opened window, click on `Load AssetMap` and select the `.map` file created (the Asset Map). Wait for the assets to display and then we can begin doing our search. So characters in the game follow this naming pattern : `avatar_[body type]_[weapon type]_[name]` for for Furina it is `avatar_girl_sword_furina`, if you need any help finding this, look up on [this website](https://assets.escartem.moe) to find it.
 
 In the name text box type the character name, and start the search.
 
