@@ -27,12 +27,12 @@ In here we will look for 3 specific assets :
 | `Gcg_CardFace_Char_Avatar_Klee_Spine.skel` | `TextAsset` |
 | `Gcg_CardFace_Char_Avatar_Klee_Spine_Atlas` | `MonoBehavior` |
 
-> [!INFO]
+> [!NOTE]
 > The non-minimal asset map we built allows us to acquire the `MonoBehavior` asset that we need, the others can be seen using a normal asset map
 
 So first, we will select both the Texture and the Text asset only, and export them using Export > Selected assets.
 
-> [!INFO]
+> [!NOTE]
 > Text assets, as the name indicates, contain text, but they are usually used for storing binary files that do not fall in the usual Unity types. For example, here the asset name ends with .skel, and the text data is gibberish; that's because it's the literal data of the .skel file. You can easily notice that if a text asset ends with an extension, otherwise it may actually be text (some file formats are also text, like .json that you may 
 encounter)
 
@@ -62,7 +62,7 @@ In here, we will look for the end of the text, also marked by the end of the las
 
 And then save the file ! And you can also rename it to something like `Gcg_CardFace_Char_Avatar_Klee_Spine.atlas`.
 
-> [!INFO]
+> [!NOTE]
 > What we just did was cleaning the raw export of the MonoBehavior, these types needs the file that the tool asked us to give that we didn't to parse them, so we exported as raw and removed the useless data, this worked because it was storing an .atlas file (which used to be a TextAsset before so that's why), but others MonoBehavior assets may not be that simple to extract !
 
 Once this step is done, we *should* be able to go but a lot of tools won't support the `.skel` file, so you need to convert it. For that use [this tool](https://github.com/wang606/SpineSkeletonDataConverter) and run it using :
