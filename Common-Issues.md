@@ -14,7 +14,8 @@ You tried to load your game directly, or too many assets at once 😉
 # The UI is broken or certain buttons are invisible/off-screen/unclickable
 
 Certain high-DPI displays on certain versions of Windows result in issues where the UI fails to display itself properly. This issue can usually be mitigated by manually resizing the window containing the problematic elements. In other cases, we recommend the following:
-<img width="500" height="268" alt="image" src="https://github.com/user-attachments/assets/449bc3c6-8aa7-42a2-ad8f-5e59fb1afa59" />
+
+<img width="800" height="430" alt="image" src="https://github.com/user-attachments/assets/449bc3c6-8aa7-42a2-ad8f-5e59fb1afa59" />
 
 # Exported `AnimationClip` objects have incorrect bone path names
 
