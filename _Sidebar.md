@@ -17,3 +17,4 @@
 * ### [Failed to deoptimise character](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#failed-to-deoptimise-character)
 * ### [Taking too much RAM !](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#taking-too-much-ram-)
 * ### [Broken UI](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#the-ui-is-broken-or-certain-buttons-are-invisibleoff-screenunclickable)
+* ### [Exported AnimationClips have incorrect bone path names](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#exported-animationclip-objects-have-incorrect-bone-path-names)
