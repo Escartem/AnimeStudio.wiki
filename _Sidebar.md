@@ -16,3 +16,4 @@
 * ### [Cannot find asset in hierarchy](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#cannot-find-asset-in-hierarchy)
 * ### [Failed to deoptimise character](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#failed-to-deoptimise-character)
 * ### [Taking too much RAM !](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#taking-too-much-ram-)
+* ### [Broken UI](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues#the-ui-is-broken-or-certain-buttons-are-invisibleoff-screenunclickable)
