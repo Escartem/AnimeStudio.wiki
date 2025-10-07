@@ -44,6 +44,8 @@ To build both Asset Map and CAB Map, you can do Maps > Build both section > Type
 
 Once they are done, you need to load the CAB Map by selecting it in the list (Maps > CAB Map section > Load)
 
+The CAB map does not resolve dependencies only known at runtime (e.g. how ZZZ avatar meshes are stored separate from the corresponding `Animator` objects), so it may still be required to manually ensure those objects are loaded.
+
 
 ***
 
