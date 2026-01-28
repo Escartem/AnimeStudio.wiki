@@ -7,3 +7,5 @@ As this version supports both the new games and all the features the original As
 Now that the distinction is clear, what will this wiki provide you ? It'll guide you through a basic setup of the tool for hoyo games along with 2 examples/tutorials that, while not necessarily covering your need, will show you how the tool works and that you should take a look.
 
 To begin, head over to [first page](https://github.com/Escartem/AnimeStudio/wiki/Introduction)
+
+Alternatively, there is also a [video tutorial](https://www.youtube.com/watch?v=cLzMA0YEGhQ) available ! You may want to consider looking at it too.
