@@ -31,6 +31,12 @@ In order to fix that, we will go on the `Shading` tab, click on the character bo
 
 Then, for every material in the list, you can disconnect the alpha input on the Principled BDSF node. If you need any help on this step, please look at [Blender documentation](https://docs.blender.org/).
 
+After doing so, if you still have incorrect looking parts like so :
+
+<img width="500" height="400" alt="image" src="https://bin.escartem.moe/2026/02/22/oydVMxszVe.png" />
+
+Select the material of the part that doesn't look correct and set the Alpha value of the texture node to `None`
+
 <img width="500" height="439" alt="image" src="https://github.com/user-attachments/assets/751d7966-f903-4f6e-9f93-d662a93a8590" />
 
 This looks better! For the final touches, we can hide the colliders (black line) and the effect meshes (white part on her dress) and the eye effects (stars in her eye)
