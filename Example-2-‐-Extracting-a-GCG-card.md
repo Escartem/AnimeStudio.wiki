@@ -105,5 +105,11 @@ Looks good, so that's it, we are fully done now (●'◡'●)
 
 ***
 
+# Common Problems
+
+* My texture has an alpha channel and the resulting animation has gray seams between segments of the model -> you need to ensure the texture is [premultiplied](https://en.wikipedia.org/wiki/Alpha_compositing#Straight_versus_premultiplied) and that the renderer also has the correct setting enabled. This is sometimes abbreviated as "PMA".
+
+* I enabled premultiplication but now I have high-contrast artifacting over the transparent regions of each segment -> you need to ensure the source texture is actually premultiplied. Some Unity games store the texture with a straight alpha, and you may need to manually premultiply the PNGs exported by Studio.
+
 
 # [📑 Now, with all we've seen so far, you should know roughly everything required for the basics of the tool. You can still look at common issues page if necessary, otherwise have fun !](https://github.com/Escartem/AnimeStudio/wiki/Common-Issues)
