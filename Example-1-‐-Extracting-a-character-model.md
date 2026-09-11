@@ -9,7 +9,7 @@ In the name text box type the character name, and start the search.
 
 <img width="500" height="405" alt="image" src="https://github.com/user-attachments/assets/15326bac-9c14-4b04-bcd4-8f4db9fccdf2" />
 
-Here we will just export the model, so we will remove the animations from the list. If you want to know how to export and use animations, [look at this video (very outdated)](https://ua4e.escartem.moe/hk4e/files/20230923_041711.mp4). So to remove them, we click on `Select Types` and uncheck `AnimationClip` and search again. Then we can select all elements in the result because there aren't too many left and click on `Load Selected` and wait for the load to finish, it may take a few minutes.
+Here we will just export the model, so we will remove the animations from the list. So to remove them, we click on `Select Types` and uncheck `AnimationClip` and search again. Then we can select all elements in the result because there aren't too many left and click on `Load Selected` and wait for the load to finish, it may take a few minutes.
 
 <img width="500" height="311" alt="image" src="https://github.com/user-attachments/assets/62900c1a-4b37-4353-acb4-8fd479cbc71f" />
 
