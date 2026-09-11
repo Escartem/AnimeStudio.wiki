@@ -8,4 +8,10 @@ Now that the distinction is clear, what will this wiki provide you ? It'll guide
 
 To begin, head over to [first page](https://github.com/Escartem/AnimeStudio/wiki/Introduction)
 
-Alternatively, there is also a [video tutorial](https://www.youtube.com/watch?v=cLzMA0YEGhQ) available ! You may want to consider looking at it too.
+There are also multiple video tutorials available ! Do note olders tutorials may not reflect the current state of the tool.
+
+* [Extracting Genshin models and animations to use them in blender/unity respectively (SEPTEMBER 2026)](https://ua4e.escartem.moe/hk4e/files/Studio_GI_Tutorial_V1.mp4)
+* [How To Import Zenless Zone Zero Animations Into Unity3D (AUGUST 2026)](https://www.youtube.com/watch?v=so6jjN1lbgM) - Thanks to TheClubVixen
+* [Arknights Endfield Model Extraction to Blender Demo (MAY 2026)](https://bin.escartem.moe/2026/05/16/VI2pLrGf01.mp4)
+* [AnimeStudio Setup and Model Extraction Tutorial (JANUARY 2026)](https://www.youtube.com/watch?v=cLzMA0YEGhQ) - Thanks to LavenderTownsGhost
+* [Full tutorial on how to load, export animations, make it work on unity, and convert it to a generic fbx (SEPTEMBER 2023)](https://ua4e.escartem.moe/hk4e/files/20230923_041711.mp4) - Thanks to undefined
